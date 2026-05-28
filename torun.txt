@@ -1,0 +1,2 @@
+gcc collectingballs.c -o game.exe -Isrc/include -Lsrc/lib -lSDL3
+.\game.exe
